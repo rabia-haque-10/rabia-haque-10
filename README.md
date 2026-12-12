@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Rabia Haque 👋</h1>
+<h3 align="center">Air-quality researcher · Civil & Environmental Engineer · BUET</h3>
 
-<!--
-**rabia-haque-10/rabia-haque-10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🌍 About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I study **urban air pollution and human exposure** in Bangladesh — measuring it with low-cost sensors, explaining it with source apportionment, and modelling its health and social impact with statistics and machine learning.
+
+- 🔬 **Research Assistant**, Bangladesh University of Engineering and Technology (BUET) — building Bangladesh's **Chemical Speciation Network**, deploying **SuperSASS** samplers, and developing an *Introduction to Air Quality & AERMOD* course for professionals
+- 👩‍🏫 **Adjunct Lecturer**, Presidency University — Environmental Engineering, Fluid Mechanics, Hydrology, Open Channel Flow, Structural Analysis
+- 🎓 **B.Eng. Civil Engineering, BUET** (Environmental & Transport specialisation) — final-semester GPA 3.97/4.00
+- 🎯 Applying for **PhD programs (Fall 2027)** in air quality and atmospheric/environmental engineering
+
+### 🔭 Research interests
+
+- Air-pollution monitoring with **IoT and machine learning**
+- **Source apportionment** (PMF) and chemical speciation of PM<sub>2.5</sub>
+- Dispersion modelling with **AERMOD**
+- AQI calculation and exposure modelling
+- Time-series analysis linking pollution to health and school absence (**ARIMA, DLNM**)
+- **GIS** mapping of pollutants
+
+### 📄 Selected work
+
+- **Indoor black carbon, ultrafine particle and PM<sub>2.5</sub> exposure in primary schools in Bangladesh** — undergraduate thesis (grade 4/4), funded by a **RISE–BUET research grant**. Year-long monitoring across urban, suburban and rural schools, linking PM<sub>2.5</sub> to attendance using ML, DLNM and ARIMA.
+- *Long-term PM<sub>2.5</sub> measurements in elementary schools in Greater Dhaka using low-cost sensors* — submitted to **Environmental Pollution**
+- *Immediate and long-term air quality changes in Bangladesh due to the COVID-19 lockdown: a critical review* — **ICACE 2024** ([proceedings](https://icace2024.cuet.ac.bd))
+
+### 🛠️ Tools
+
+**Data & modelling:** Python · MATLAB · C/C++ · Machine learning (regression & classification) · PMF · AERMOD  
+**Geospatial & field:** ArcGIS · Remote sensing (NASA ARSET) · KoboToolbox  
+**Engineering:** AutoCAD · ETABS · SAP2000
+
+### 🤝 Beyond research
+
+ASCE student chapter · Wikimedia Bangladesh · Eco-Network (assistant team coordinator) · volunteer on hospital air-filtration and Metro Rail research surveys
+
+---
+
+<p align="center"><i>Open to research collaborations on air quality, exposure science and environmental data.</i></p>
