@@ -1,5 +1,6 @@
 <h1 align="center">Hi, I'm Rabia Haque 👋</h1>
 <h3 align="center">Air-quality researcher · Civil & Environmental Engineer · BUET</h3>
+
 <p align="center">
   <a href="https://rabia-haque-10.github.io"><img src="https://img.shields.io/badge/Website-123A5E?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://rabia-haque-10.github.io/Rabia_Haque_CV.pdf"><img src="https://img.shields.io/badge/CV-C4607A?style=flat&logo=readthedocs&logoColor=white" alt="CV"></a>
@@ -16,8 +17,8 @@
 I study **urban air pollution and human exposure** in Bangladesh — measuring it with low-cost sensors, explaining it with source apportionment, and modelling its health and social impact with statistics and machine learning.
 
 - 🔬 **Research Assistant**, Bangladesh University of Engineering and Technology (BUET) — building Bangladesh's **Chemical Speciation Network**, deploying **SuperSASS** samplers, and developing an *Introduction to Air Quality & AERMOD* course for professionals
-- 👩‍🏫 **Adjunct Lecturer**, Presidency University — Environmental Engineering, Fluid Mechanics, Hydrology, Open Channel Flow, Structural Analysis
-- 🎓 **B.Eng. Civil Engineering, BUET** (Environmental & Transport specialisation) — final-semester GPA 3.97/4.00
+- 👩‍🏫 **Adjunct Lecturer**, Presidency University — courses taught: Environmental Engineering I, Environmental Engineering Sessional I, Fluid Mechanics, Open Channel Flow, Hydrology and Irrigation Engineering, Structural Analysis and Design II, Structural Mechanics and Materials Sessional, Transportation Engineering Sessional II
+- 🎓 **B.Sc. in Civil Engineering, BUET** (Environmental & Transport specialisation) — CGPA 3.65/4.00 (final semester 3.97/4.00) · WES-evaluated GPA 3.75/4.00
 - 🎯 Applying for **PhD programs (Fall 2027)** in air quality and atmospheric/environmental engineering
 
 ### 🔭 Research interests
