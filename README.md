@@ -16,7 +16,7 @@
 
 I study **urban air pollution and human exposure** in Bangladesh — measuring it with low-cost sensors, explaining it with source apportionment, and modelling its health and social impact with statistics and machine learning.
 
-- 🔬 **Research Assistant**, Bangladesh University of Engineering and Technology (BUET) — building Bangladesh's **Chemical Speciation Network**, deploying **SuperSASS** samplers, and developing an *Introduction to Air Quality & AERMOD* course for professionals
+- 🔬 **Research Assistant**, Bangladesh University of Engineering and Technology (BUET), on the BUET–University of Washington project [*Developing Tools to Improve Air Quality Management in Bangladesh*](https://depts.washington.edu/airqual/bangladesh.php) ([project team](https://depts.washington.edu/airqual/bangladesh/people/)) — building Bangladesh's **Chemical Speciation Network**, deploying **SuperSASS** samplers, and developing an *Introduction to Air Quality & AERMOD* course for professionals
 - 👩‍🏫 **Adjunct Lecturer**, Presidency University — courses taught: Environmental Engineering I, Environmental Engineering Sessional I, Fluid Mechanics, Open Channel Flow, Hydrology and Irrigation Engineering, Structural Analysis and Design II, Structural Mechanics and Materials Sessional, Transportation Engineering Sessional II
 - 🎓 **B.Sc. in Civil Engineering, BUET** (Environmental & Transport specialisation) — CGPA 3.65/4.00 (final semester 3.97/4.00) · WES-evaluated GPA 3.75/4.00
 - 🎯 Applying for **PhD programs (Fall 2027)** in air quality and atmospheric/environmental engineering
